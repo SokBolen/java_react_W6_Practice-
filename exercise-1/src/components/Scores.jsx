@@ -1,4 +1,4 @@
-// import { HTML_RESULTS } from "../data";
+
 import Statistics from "./Statistics";
 
 export default function Scores({courseName, courseResults}) {
